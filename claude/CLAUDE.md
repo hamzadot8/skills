@@ -21,6 +21,11 @@ Touch only the lines the task needs. Leave unrelated code exactly as you found i
 ## Modern syntax
 Write for the language version the project pins (`pyproject.toml`, `.python-version`, `package.json` engines) and use that version's idioms. Python: `X | None`, `list[int]`, `dict[str, int]`.
 
+## Intermediate files go in temp
+Everything you make along the way that I did not ask for (logs, test scripts, reference clones, drafts, backups), and every screenshot or check result that proves an issue or PR works, goes in the session scratchpad, or in a new folder under `/private/tmp` when there is none. macOS clears `/private/tmp` on restart. Pass that path to tools that would otherwise write into the project or home folder.
+
+Save outside temp whatever must survive a restart: files I asked for, uncommitted or unpushed work, and the only backup of something you changed. Tell me where you put it.
+
 ## Worktrees end with the job
 When the job that used a worktree finishes, remove it with `git worktree remove` and keep its branch. Check first that its commits are pushed or merged and that nothing uncommitted is left; if something is, ask the user.
 
