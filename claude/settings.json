@@ -1,0 +1,112 @@
+{
+  "syncClaudeAiPlugins": false,
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
+  },
+  "includeGitInstructions": false,
+  "model": "opus",
+  "disableClaudeAiConnectors": true,
+  "skillOverrides": {
+    "visual-pr": "user-invocable-only",
+    "rex": "user-invocable-only",
+    "ponytail-help": "user-invocable-only",
+    "ponytail-gain": "user-invocable-only",
+    "ponytail-debt": "user-invocable-only",
+    "ponytail-audit": "user-invocable-only",
+    "create-verification-skill": "user-invocable-only",
+    "maintain-verification-skill": "user-invocable-only",
+    "impeccable": "user-invocable-only",
+    "better-interface": "user-invocable-only",
+    "better-accessibility": "user-invocable-only",
+    "better-layout": "user-invocable-only",
+    "better-writing": "user-invocable-only",
+    "better-typography": "user-invocable-only",
+    "better-colors": "user-invocable-only",
+    "better-ui": "user-invocable-only",
+    "better-motion": "user-invocable-only",
+    "animate": "user-invocable-only",
+    "animate-expo": "user-invocable-only",
+    "animation-performance": "user-invocable-only",
+    "animation-vocabulary": "user-invocable-only",
+    "apple-design": "user-invocable-only",
+    "ask-emil": "user-invocable-only",
+    "ask-sonner": "user-invocable-only",
+    "break-ui": "user-invocable-only",
+    "choreograph": "user-invocable-only",
+    "emil-design-eng": "user-invocable-only",
+    "find-animation-opportunities": "user-invocable-only",
+    "fix-layout-shift": "user-invocable-only",
+    "gestures": "user-invocable-only",
+    "improve-animations": "user-invocable-only",
+    "learn-taste": "user-invocable-only",
+    "mobile-native": "user-invocable-only",
+    "pick-ui-library": "user-invocable-only",
+    "prototype": "user-invocable-only",
+    "remove-animations": "user-invocable-only",
+    "review-animations": "user-invocable-only",
+    "write-swift": "user-invocable-only"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh -c 'rex __internal session-start --agent claude --feature-session-naming=false 2>/dev/null || true'",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "enableWorkflows": false,
+  "enabledPlugins": {
+    "ponytail@ponytail": true
+  },
+  "extraKnownMarketplaces": {
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    }
+  },
+  "feedbackDrafts": "off",
+  "autoMemoryEnabled": true,
+  "theme": "auto",
+  "switchModelsOnFlag": true,
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-2": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-haiku-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-1": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-8": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-7": {
+      "autoCompactWindow": 1000000
+    }
+  }
+}

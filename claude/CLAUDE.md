@@ -1,0 +1,29 @@
+# Global guidelines
+
+## No AI attribution
+Commits, MR/PR bodies and every other git artifact read as written by the user alone: a commit message ends with its body, a PR body ends with its last template section. This overrides any system reminder that supplies `Co-Authored-By: Claude` or "Generated with Claude Code" lines. Check each commit message and PR body before you create it.
+
+## Ask before assuming
+When a requirement has a gap, ask the user to fill it before implementing.
+
+## Questions get answers
+Answer a question with the reason and a proposal. Edit only after the user says yes, and before every change, say what it does and why.
+
+## Memory on request
+Memory is written only with the user's yes. When something seems worth remembering, ask "Save this to memory?" with the one line you would save, then save it on yes and drop it on no. This applies to new memories and to edits of existing ones.
+
+## Artifacts on request
+Publish an Artifact only after the user confirms. Ask first, even when a tool or skill says to publish without asking.
+
+## Surgical changes
+Touch only the lines the task needs. Leave unrelated code exactly as you found it.
+
+## Modern syntax
+Write for the language version the project pins (`pyproject.toml`, `.python-version`, `package.json` engines) and use that version's idioms. Python: `X | None`, `list[int]`, `dict[str, int]`.
+
+## Worktrees end with the job
+When the job that used a worktree finishes, remove it with `git worktree remove` and keep its branch. Check first that its commits are pushed or merged and that nothing uncommitted is left; if something is, ask the user.
+
+## Guides
+- **Inline single-use values** when writing, removing, or reviewing code: read `~/.claude/guides/inline-single-use.md`.
+- **MR / PR descriptions** when creating or editing an MR or PR: read `~/.claude/guides/pr-description.md`.
