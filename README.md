@@ -333,6 +333,7 @@ sync.sh                  adopts new skills and links everything
 | Skill | Use |
 |---|---|
 | [`ship-issue`](claude/skills/ship-issue/SKILL.md) | Takes an issue to open PRs: slices, review loop, browser run, handoff |
+| [`tidy`](claude/skills/tidy/SKILL.md) | Brings a repo's issues, PRs/MRs, review threads and Jira tickets in line with the merged code, after one approval |
 | [`confluence-pages`](claude/skills/confluence-pages/SKILL.md) | Edits and visually checks Confluence pages without rereading them |
 | [`jira-task-intake`](claude-ai/jira-task-intake/SKILL.md) | Interviews me, then files the Jira issue in the right sprint. The live copy is in claude.ai, and this one has placeholders for my site's details |
 
