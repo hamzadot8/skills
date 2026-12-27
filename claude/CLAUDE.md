@@ -29,6 +29,9 @@ Save outside temp whatever must survive a restart: files I asked for, uncommitte
 ## Worktrees end with the job
 When the job that used a worktree finishes, remove it with `git worktree remove` and keep its branch. Check first that its commits are pushed or merged and that nothing uncommitted is left; if something is, ask the user.
 
+## Subagents on Opus under Fable
+When the session's model is Fable, start every subagent on Opus: pass `model: "opus"` to the Agent tool, and the Opus model to `delegate_task`. A fork always runs on the session's model, so use a fresh agent when the model matters. On any other session model, leave the subagent model unset.
+
 ## Guides
 - **Inline single-use values** when writing, removing, or reviewing code: read `~/.claude/guides/inline-single-use.md`.
 - **MR / PR descriptions** when creating or editing an MR or PR: read `~/.claude/guides/pr-description.md`.
