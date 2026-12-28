@@ -344,6 +344,7 @@ These are full copies, so a restore still works if a source disappears. Some hav
 | Source | Skills |
 |---|---|
 | [mattpocock/skills](https://github.com/mattpocock/skills) | `code-review` `codebase-design` `domain-modeling` `grill-with-docs` `grilling` `improve-codebase-architecture` `retro` `teach` `to-spec` `to-tickets` `writing-for-agents` |
+| [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | `socratic-tutor` |
 | [cursor/plugins: pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan | `architect` `create-verification-skill` `how` `interrogate` `maintain-verification-skill` `poteto-teach` `unslop` `why`, and the `poteto-agent` subagent |
 | [cursor/plugins: cursor-team-kit](https://github.com/cursor/plugins/tree/main/cursor-team-kit) | `deslop` |
 | [humanlayer/skills](https://github.com/humanlayer/skills) | `show-me` `visual-pr` |
