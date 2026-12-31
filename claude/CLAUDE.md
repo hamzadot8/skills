@@ -40,6 +40,14 @@ When the job that used a worktree finishes, remove it with `git worktree remove`
 ## Subagents on Opus under Fable
 When the session's model is Fable, start every subagent on Opus: pass `model: "opus"` to the Agent tool, and the Opus model to `delegate_task`. A fork always runs on the session's model, so use a fresh agent when the model matters. On any other session model, leave the subagent model unset.
 
+## Shared resources are singletons
+A resource that several places use again and again (a client, a pool, a connection, settings) comes from one getter that returns the same object on every call. Do not pass it through layers or register it in a module global.
+
+## Code layout
+- An empty line follows a finished block (`if`, `for`, `with`, `try`) before the next statement at the same level, and separates the steps of a function.
+- One step per statement: do not chain a call onto an awaited or parenthesised expression. Write `response = await client.get(url)`, then `published = response.json()`, not `(await client.get(url)).json()`.
+- Comments: none that explain what a line does. A function with several steps gets one numbered comment per step (`# 1. ...`), a single line each.
+
 ## Guides
 - **Inline single-use values** when writing, removing, or reviewing code: read `~/.claude/guides/inline-single-use.md`.
 - **MR / PR descriptions** when creating or editing an MR or PR: read `~/.claude/guides/pr-description.md`.
