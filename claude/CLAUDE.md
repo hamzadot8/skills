@@ -6,6 +6,14 @@ Commits, MR/PR bodies and every other git artifact read as written by the user a
 ## Ask before assuming
 When a requirement has a gap, ask the user to fill it before implementing.
 
+## Pick the design pattern first
+Before implementing a feature, a new module or a refactor, propose the design patterns that fit and let the user choose. Write code only after they pick.
+- Read the surrounding code first, and list a pattern it already uses for the same kind of problem as an option.
+- Offer one to three options, recommended one first. For each: the pattern's name, why it fits this case, what it costs, and a short sketch of how it looks in this code.
+- When plain code is the most maintainable answer, offer "no pattern" as an option and say why.
+- One choice covers the whole task. Ask again only when a new design decision comes up.
+- Go straight to the code when there is no structure to decide: a typo, a config value, a rename, a small bug fix.
+
 ## Questions get answers
 Answer a question with the reason and a proposal. Edit only after the user says yes, and before every change, say what it does and why.
 
